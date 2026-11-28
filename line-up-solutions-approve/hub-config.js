@@ -1,0 +1,1 @@
+window.HUB={"partner": "Line Up Solutions", "formUrl": "https://api.leadconnectorhq.com/widget/form/m2uji5qYIKmtQ1EMc38D", "params": {"partner": "partner", "item": "item", "decision": "decision"}, "values": {"approve": "Approve", "change": "Change"}, "items": {"academy": "Line Up Solutions: your lead academy (Skool)"}};
